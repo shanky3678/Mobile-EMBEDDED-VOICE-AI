@@ -1,0 +1,19 @@
+# Core dependencies for LFM2.5-Audio Mobile Runner
+# Python 3.8+ required
+
+# Model download and management
+huggingface-hub>=0.20.0
+
+# LLM inference
+llama-cpp-python>=0.2.0
+
+# Web UI
+gradio>=4.0.0
+
+# Audio processing
+numpy>=1.24.0
+soundfile>=0.12.0
+
+# Optional: For better audio handling
+# librosa>=0.10.0
+# scipy>=1.10.0
